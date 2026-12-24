@@ -1,6 +1,6 @@
 {
   "name": "code-explorer",
-  "version": "2.5.6",
+  "version": "2.5.7",
   "description": "See your architecture and control it deterministically: cross-service API, queue, and SQL data lineage, blast-radius impact, and Cypher architecture gates across 90 languages and infra formats.",
   "author": {
     "name": "Slava Mikhailov",
@@ -15,7 +15,10 @@
     "shortDescription": "See your architecture & enforce rules with Cypher",
     "developerName": "Slava Mikhailov",
     "category": "Developer Tools",
-    "capabilities": ["Skills", "MCP tools"],
+    "capabilities": [
+      "Skills",
+      "MCP tools"
+    ],
     "websiteURL": "https://code-explorer.app"
   }
 }
